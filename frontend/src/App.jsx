@@ -24,7 +24,7 @@ const menuItems = [
   { name: 'Settings', icon: Settings },
 ]
 
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'https://autoflow-ai-backend-airr.onrender.com'
 
 export default function App() {
   const [active, setActive] = useState('Overview')
