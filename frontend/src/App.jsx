@@ -15,6 +15,7 @@ import {
   Sparkles, ChevronRight, Send, Copy, Loader2,
   MessageSquare, RotateCcw, Bot, Upload
 } from 'lucide-react'
+import { Analytics } from '@vercel/analytics/react'
 
 const menuItems = [
   { name: 'Overview', icon: LayoutDashboard },
@@ -1747,6 +1748,7 @@ if (item.name === 'Overview') {
 
         </div>
       </main>
+      <Analytics />
     </div>
   )
 }
